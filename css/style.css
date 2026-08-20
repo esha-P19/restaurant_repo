@@ -1,19 +1,11 @@
 
 .hero-banner {
-    /* Replace with your actual image path or URL */
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
-    
-    /* Forces the background image to cover the entire section space */
     background-size: cover;
-    
-    /* Keeps the image centered perfectly during browser resizing */
     background-position: center;
-    
-    /* Sets the height of your banner (use 100vh for a full-screen banner) */
     min-height: 100vh; 
 }
 
-/* Optional: Adds readability to text over bright images */
 .text-shadow {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
